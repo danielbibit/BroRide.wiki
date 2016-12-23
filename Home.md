@@ -4,9 +4,7 @@ BroRide é um aplicativo gerenciador de caronas (ride), seu objetivo é calcular
 
 1º etapa, registrar todas as pessoas que pegam uma carona, incluindo o motorista, atrávez da sessão Usuários no menu lateral do programa. 
 
-2º etapa, cadastrar os carros usados para oferecer a carona, usando a sessão Veículos
-***
- no menu lateral. 
+2º etapa, cadastrar os carros usados para oferecer a carona, usando a sessão Veículos no menu lateral. 
 
 3º etapa, cadastrar a carona em si, usando a sessão Carona no menu lateral. 
 
