@@ -1,3 +1,3 @@
 Desenvolvido por:
-Pedro Ramos Krauze Diehl e
-Daniel Moraes dos Santos
+Daniel Moraes dos Santos e
+Pedro Ramos Krauze Diehl
